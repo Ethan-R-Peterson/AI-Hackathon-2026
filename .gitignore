@@ -1,0 +1,16 @@
+# Never track large lecture recordings
+static/lectures/*.mp4
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env# Ignore large lecture videos
+static/lectures/*.mp4
+
+# Python stuff
+venv/
+__pycache__/
+*.pyc
+.DS_Store

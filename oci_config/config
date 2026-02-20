@@ -1,0 +1,6 @@
+[DEFAULT]
+user=ocid1.user.oc1..aaaaaaaael2fzura5ueqbj56afcbhf6uvujz2z6fvgcw63pvbm7bta5wakoq
+fingerprint=63:7b:2a:b8:b8:f6:fc:36:04:3d:64:ef:5e:7d:5f:33
+tenancy=ocid1.tenancy.oc1..aaaaaaaagdhknljg5yjj3abe3m6elvtru7jvkdx4sv7hybibkgkprodo2fka
+region=us-ashburn-1
+key_file=oci_config/oci_api_key.pem

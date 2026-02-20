@@ -1,0 +1,2887 @@
+[
+  {
+    "start": 0.0,
+    "end": 16.4,
+    "text": "Hello."
+  },
+  {
+    "start": 16.4,
+    "end": 19.16,
+    "text": "Hello, everyone."
+  },
+  {
+    "start": 19.16,
+    "end": 20.16,
+    "text": "I'm Boris."
+  },
+  {
+    "start": 20.16,
+    "end": 25.8,
+    "text": "I'm a member of Technical Staff here at Anthropic and I created Quad Code."
+  },
+  {
+    "start": 25.8,
+    "end": 29.92,
+    "text": "I'm here to talk to you about some practical tips and tricks for using Quad Code."
+  },
+  {
+    "start": 29.92,
+    "end": 31.92,
+    "text": "It's going to be very practical."
+  },
+  {
+    "start": 31.92,
+    "end": 37.36,
+    "text": "I'm not going to go too much into the history or the theory or anything like this."
+  },
+  {
+    "start": 37.36,
+    "end": 42.84,
+    "text": "Before we start, can we get a quick show of hands who has used Quad Code before?"
+  },
+  {
+    "start": 42.84,
+    "end": 43.84,
+    "text": "Yeah."
+  },
+  {
+    "start": 43.84,
+    "end": 46.28,
+    "text": "That's what we like to see."
+  },
+  {
+    "start": 46.28,
+    "end": 49.68,
+    "text": "For everyone that didn't raise your hands, I know you're not supposed to do this while"
+  },
+  {
+    "start": 49.68,
+    "end": 50.68,
+    "text": "people are talking."
+  },
+  {
+    "start": 51.08,
+    "end": 59.68,
+    "text": "If you can open your laptop and type this, and this will help you install Quad Code"
+  },
+  {
+    "start": 59.68,
+    "end": 67.24,
+    "text": "just so you can follow along for the rest of the talk."
+  },
+  {
+    "start": 67.24,
+    "end": 69.08,
+    "text": "Oh, you need is no JS if you have it."
+  },
+  {
+    "start": 69.08,
+    "end": 70.08,
+    "text": "This should work."
+  },
+  {
+    "start": 70.08,
+    "end": 80.6,
+    "text": "If you don't have to follow along, but if you don't have it yet, this is your first"
+  },
+  {
+    "start": 80.6,
+    "end": 86.0,
+    "text": "chance to install it so you can follow along."
+  },
+  {
+    "start": 86.0,
+    "end": 87.52,
+    "text": "So what is Quad Code?"
+  },
+  {
+    "start": 87.52,
+    "end": 91.08,
+    "text": "Quad Code is a new kind of AI assistant."
+  },
+  {
+    "start": 91.08,
+    "end": 95.0,
+    "text": "There's been different generations of AI assistants for coding."
+  },
+  {
+    "start": 95.0,
+    "end": 98.84,
+    "text": "Most of them have been about completing a line at a time, completing a few lines of"
+  },
+  {
+    "start": 98.84,
+    "end": 100.6,
+    "text": "code at a time."
+  },
+  {
+    "start": 100.6,
+    "end": 102.0,
+    "text": "Quad Code is not for that."
+  },
+  {
+    "start": 102.0,
+    "end": 103.39999999999999,
+    "text": "It's fully agentec."
+  },
+  {
+    "start": 103.39999999999999,
+    "end": 108.91999999999999,
+    "text": "It's meant for building features for writing entire functions, entire files, fixing"
+  },
+  {
+    "start": 108.92,
+    "end": 112.72,
+    "text": "entire bugs at the same time."
+  },
+  {
+    "start": 112.72,
+    "end": 116.6,
+    "text": "What's cool about Quad Code is it works with all of your tools."
+  },
+  {
+    "start": 116.6,
+    "end": 118.12,
+    "text": "You don't have to change out your workflow."
+  },
+  {
+    "start": 118.12,
+    "end": 120.4,
+    "text": "You don't have to swap everything to start using it."
+  },
+  {
+    "start": 120.4,
+    "end": 128.32,
+    "text": "Whatever IDE use, if you use VS Code or if you use X code or if you use JetBrains IDs,"
+  },
+  {
+    "start": 128.32,
+    "end": 132.08,
+    "text": "there's some people out on Throbbick that you can't pry them from their cold dead hands,"
+  },
+  {
+    "start": 132.08,
+    "end": 136.36,
+    "text": "but they use Quad Code because Quad Code works with every single IDE, every terminal out"
+  },
+  {
+    "start": 136.36,
+    "end": 137.36,
+    "text": "there."
+  },
+  {
+    "start": 137.36,
+    "end": 143.16000000000003,
+    "text": "It will work locally over remote SSH, over Teamox, whatever environment you're in."
+  },
+  {
+    "start": 143.16000000000003,
+    "end": 146.88000000000002,
+    "text": "You can run it."
+  },
+  {
+    "start": 146.88000000000002,
+    "end": 151.12,
+    "text": "It's general purpose and this is something where if you haven't used these kind of free"
+  },
+  {
+    "start": 151.12,
+    "end": 155.92000000000002,
+    "text": "form coding assistants in the past, it can be kind of hard to figure out how to get started"
+  },
+  {
+    "start": 155.92000000000002,
+    "end": 159.64000000000001,
+    "text": "because you open it up and you just see a prompt bar and you might wonder, what do I do"
+  },
+  {
+    "start": 159.64000000000001,
+    "end": 160.64000000000001,
+    "text": "with this?"
+  },
+  {
+    "start": 160.64000000000001,
+    "end": 161.64000000000001,
+    "text": "What do I type in?"
+  },
+  {
+    "start": 161.64000000000001,
+    "end": 165.72000000000003,
+    "text": "It's a power tool so you can use it for a lot of things, but also because it can do so"
+  },
+  {
+    "start": 165.72,
+    "end": 169.4,
+    "text": "much, we don't try to guide you towards a particular workflow because you should be"
+  },
+  {
+    "start": 169.4,
+    "end": 177.2,
+    "text": "able to use it however you want as an engineer."
+  },
+  {
+    "start": 177.2,
+    "end": 181.28,
+    "text": "As you open up Quad Code for the first time, there's a few things that we recommend doing"
+  },
+  {
+    "start": 181.28,
+    "end": 183.4,
+    "text": "to get your environments set up."
+  },
+  {
+    "start": 183.4,
+    "end": 184.4,
+    "text": "These are pretty straightforward."
+  },
+  {
+    "start": 184.4,
+    "end": 187.32,
+    "text": "So run terminal set up, this will give you shift enter for new lines so you don't have"
+  },
+  {
+    "start": 187.32,
+    "end": 191.12,
+    "text": "to do backslashes, enter new lines."
+  },
+  {
+    "start": 191.12,
+    "end": 193.28,
+    "text": "It makes it a little bit nicer to use."
+  },
+  {
+    "start": 193.28,
+    "end": 199.0,
+    "text": "Do slash theme to set light mode or dark mode or doltanize themes."
+  },
+  {
+    "start": 199.0,
+    "end": 200.88,
+    "text": "You can do slash install GitHub app."
+  },
+  {
+    "start": 200.88,
+    "end": 207.68,
+    "text": "So today we announced a GitHub app where you can add mention, cloud on any GitHub issue"
+  },
+  {
+    "start": 207.68,
+    "end": 209.08,
+    "text": "or pull request."
+  },
+  {
+    "start": 209.08,
+    "end": 213.48,
+    "text": "So just run this command in your terminal."
+  },
+  {
+    "start": 213.48,
+    "end": 216.84,
+    "text": "You can customize the set of allowed tools that you can use so you're not prompted for"
+  },
+  {
+    "start": 216.84,
+    "end": 217.84,
+    "text": "it every time."
+  },
+  {
+    "start": 217.84,
+    "end": 218.84,
+    "text": "This is pretty convenient."
+  },
+  {
+    "start": 218.84,
+    "end": 220.16,
+    "text": "First off, I'm prompted about a bunch."
+  },
+  {
+    "start": 220.16,
+    "end": 224.52,
+    "text": "I'll definitely customize it in this way so I don't have to accept it every time."
+  },
+  {
+    "start": 224.52,
+    "end": 228.35999999999999,
+    "text": "And something that I actually do is for a lot of my prompts, I won't hand type them into"
+  },
+  {
+    "start": 228.35999999999999,
+    "end": 229.6,
+    "text": "Quad Code."
+  },
+  {
+    "start": 229.6,
+    "end": 234.28,
+    "text": "If you're on macOS, you can go into your system settings under accessibility's dictation"
+  },
+  {
+    "start": 234.28,
+    "end": 235.92,
+    "text": "and you can enable it."
+  },
+  {
+    "start": 235.92,
+    "end": 242.04,
+    "text": "And so something I do is you just hit the dictation key twice and you can just speak your prompt."
+  },
+  {
+    "start": 242.04,
+    "end": 243.88,
+    "text": "And it helps a lot to have specific prompts."
+  },
+  {
+    "start": 243.88,
+    "end": 244.88,
+    "text": "So this is actually pretty awesome."
+  },
+  {
+    "start": 244.88,
+    "end": 249.16,
+    "text": "You can just talk to Quad Code and you would another engineer and you don't have to type"
+  },
+  {
+    "start": 249.16,
+    "end": 254.4,
+    "text": "a lot of code."
+  },
+  {
+    "start": 254.4,
+    "end": 258.15999999999997,
+    "text": "So when you're starting out with Quad Code, it's so freeform and it can do everything."
+  },
+  {
+    "start": 258.15999999999997,
+    "end": 259.68,
+    "text": "What do you start with?"
+  },
+  {
+    "start": 259.68,
+    "end": 263.12,
+    "text": "The thing I recommend above everything else is starting with code based Q&A."
+  },
+  {
+    "start": 263.12,
+    "end": 266.88,
+    "text": "So just asking your question, asking questions here at CodeBase."
+  },
+  {
+    "start": 266.88,
+    "end": 269.84,
+    "text": "This is something that we teach new hires at Anthropic."
+  },
+  {
+    "start": 269.84,
+    "end": 273.72,
+    "text": "So on the first day, in technical onboarding, you learn about Quad Code, you download it,"
+  },
+  {
+    "start": 273.72,
+    "end": 274.96,
+    "text": "you get it set up."
+  },
+  {
+    "start": 274.96,
+    "end": 278.36,
+    "text": "And then you immediately start asking questions about the code base."
+  },
+  {
+    "start": 278.36,
+    "end": 281.48,
+    "text": "And in the past, when you were doing technical onboarding, it's something that taxes the team"
+  },
+  {
+    "start": 281.48,
+    "end": 282.68,
+    "text": "a lot."
+  },
+  {
+    "start": 282.68,
+    "end": 286.08000000000004,
+    "text": "You have to ask other engineers on the team questions."
+  },
+  {
+    "start": 286.08000000000004,
+    "end": 287.68,
+    "text": "You have to look around the code and this takes a while."
+  },
+  {
+    "start": 287.68,
+    "end": 289.56,
+    "text": "You have to figure out how to use the tools."
+  },
+  {
+    "start": 289.56,
+    "end": 292.0,
+    "text": "This takes a long time."
+  },
+  {
+    "start": 292.0,
+    "end": 295.2,
+    "text": "With Quad Code, you can just ask Quad Code and it'll explore the code base."
+  },
+  {
+    "start": 295.2,
+    "end": 296.88,
+    "text": "It'll answer these kind of questions."
+  },
+  {
+    "start": 296.88,
+    "end": 300.84000000000003,
+    "text": "And so at Anthropic, onboarding used to take about two or three weeks for technical hires."
+  },
+  {
+    "start": 300.84000000000003,
+    "end": 305.6,
+    "text": "It's now about two or three days."
+  },
+  {
+    "start": 305.6,
+    "end": 309.32000000000005,
+    "text": "And what's also kind of cool about Q&A is we don't do any sort of indexing."
+  },
+  {
+    "start": 309.32000000000005,
+    "end": 311.20000000000005,
+    "text": "So there's no remote database with your code."
+  },
+  {
+    "start": 311.20000000000005,
+    "end": 312.48,
+    "text": "We don't upload it anywhere."
+  },
+  {
+    "start": 312.48,
+    "end": 313.92,
+    "text": "Your code stays vocal."
+  },
+  {
+    "start": 313.92,
+    "end": 317.12,
+    "text": "We do not train generative models on the code."
+  },
+  {
+    "start": 317.12,
+    "end": 318.12,
+    "text": "So it's there."
+  },
+  {
+    "start": 318.12,
+    "end": 319.12,
+    "text": "You control it."
+  },
+  {
+    "start": 319.12,
+    "end": 321.0,
+    "text": "There's no indices or anything like this."
+  },
+  {
+    "start": 321.0,
+    "end": 323.24,
+    "text": "And what that means is also there's no setup."
+  },
+  {
+    "start": 323.24,
+    "end": 326.08000000000004,
+    "text": "So you start Quad, you download it, you start it, there's no indexing."
+  },
+  {
+    "start": 326.08000000000004,
+    "end": 327.08000000000004,
+    "text": "You don't have to wait."
+  },
+  {
+    "start": 327.08000000000004,
+    "end": 330.68,
+    "text": "You can just use it right away."
+  },
+  {
+    "start": 330.68,
+    "end": 331.76000000000005,
+    "text": "This is a technical talk."
+  },
+  {
+    "start": 331.76,
+    "end": 335.56,
+    "text": "So I'm going to show some very specific prompts and very specific code samples that you can"
+  },
+  {
+    "start": 335.56,
+    "end": 339.96,
+    "text": "use and hopefully improve and upload your Quad Code experience."
+  },
+  {
+    "start": 339.96,
+    "end": 343.96,
+    "text": "So some kind of questions that you can ask is, you know, how is this particular piece of"
+  },
+  {
+    "start": 343.96,
+    "end": 346.36,
+    "text": "code used or how do I instantiate this thing?"
+  },
+  {
+    "start": 346.36,
+    "end": 349.56,
+    "text": "And Quad Code won't just do like a text search and try to answer this."
+  },
+  {
+    "start": 349.56,
+    "end": 354.2,
+    "text": "It'll often go a level deeper and it'll try to find examples of how is this class instantiated,"
+  },
+  {
+    "start": 354.2,
+    "end": 355.96,
+    "text": "how is it used?"
+  },
+  {
+    "start": 355.96,
+    "end": 357.64,
+    "text": "And it'll give you a much deeper answer."
+  },
+  {
+    "start": 357.64,
+    "end": 361.0,
+    "text": "So something that you would get out of a week year documentation instead of just like"
+  },
+  {
+    "start": 361.0,
+    "end": 367.4,
+    "text": "command F. Something that I do a lot also is ask it about git history."
+  },
+  {
+    "start": 367.4,
+    "end": 371.0,
+    "text": "So for example, you know, why does this function have 15 arguments?"
+  },
+  {
+    "start": 371.0,
+    "end": 373.0,
+    "text": "And why are the arguments named this weird way?"
+  },
+  {
+    "start": 373.0,
+    "end": 375.56,
+    "text": "And this is something I bet in all of our code bases."
+  },
+  {
+    "start": 375.56,
+    "end": 379.32,
+    "text": "You have some function like this or some class like this."
+  },
+  {
+    "start": 379.32,
+    "end": 382.92,
+    "text": "And Quad Code can look through git history and it'll look to figure out how did these"
+  },
+  {
+    "start": 382.92,
+    "end": 386.04,
+    "text": "arguments get introduced and who introduced them and what was the situation, what are"
+  },
+  {
+    "start": 386.04,
+    "end": 388.24,
+    "text": "the issues that those commits linked to?"
+  },
+  {
+    "start": 388.24,
+    "end": 390.12,
+    "text": "And it'll look through all this and summarize it."
+  },
+  {
+    "start": 390.12,
+    "end": 394.48,
+    "text": "And you don't have to tell it that in all these, in all this detail, you just ask it."
+  },
+  {
+    "start": 394.48,
+    "end": 398.2,
+    "text": "So just say look through git history and I don't know to do this."
+  },
+  {
+    "start": 398.2,
+    "end": 400.64,
+    "text": "The reason it knows by the way is not because we prompted it to."
+  },
+  {
+    "start": 400.64,
+    "end": 403.68,
+    "text": "There's nothing in the system prompt about looking through git history."
+  },
+  {
+    "start": 403.68,
+    "end": 405.72,
+    "text": "It knows it because the model was awesome."
+  },
+  {
+    "start": 405.72,
+    "end": 408.68,
+    "text": "And if you tell it to use git, it'll know how to use git."
+  },
+  {
+    "start": 408.68,
+    "end": 412.44,
+    "text": "So we're lucky to be building on such a good model."
+  },
+  {
+    "start": 412.44,
+    "end": 415.52,
+    "text": "I often ask about GitHub issues."
+  },
+  {
+    "start": 415.52,
+    "end": 420.12,
+    "text": "So you know, I can use web fetch and they can fetch issues and look up context on issues"
+  },
+  {
+    "start": 420.12,
+    "end": 421.12,
+    "text": "too."
+  },
+  {
+    "start": 421.12,
+    "end": 423.28,
+    "text": "And this is pretty awesome."
+  },
+  {
+    "start": 423.28,
+    "end": 427.71999999999997,
+    "text": "And this is something that I do every single Monday in our weekly stand up is I ask,"
+  },
+  {
+    "start": 427.71999999999997,
+    "end": 428.71999999999997,
+    "text": "what did I ship this week?"
+  },
+  {
+    "start": 428.71999999999997,
+    "end": 432.56,
+    "text": "And Quad Code looks to the log, it knows my username and it'll just give me a nice read"
+  },
+  {
+    "start": 432.56,
+    "end": 434.44,
+    "text": "out everything I shipped."
+  },
+  {
+    "start": 434.44,
+    "end": 440.88,
+    "text": "And I'll just copy and paste that into a docs."
+  },
+  {
+    "start": 440.88,
+    "end": 442.2,
+    "text": "So yeah, that's tip number one."
+  },
+  {
+    "start": 442.2,
+    "end": 445.47999999999996,
+    "text": "For people that have not used Quad Code before, if you're just showing it to someone for"
+  },
+  {
+    "start": 445.48,
+    "end": 449.16,
+    "text": "the first time on board in your team, the thing we definitely recommend is start with"
+  },
+  {
+    "start": 449.16,
+    "end": 450.16,
+    "text": "code base Q&A."
+  },
+  {
+    "start": 450.16,
+    "end": 451.64000000000004,
+    "text": "Don't start by using fancy tools."
+  },
+  {
+    "start": 451.64000000000004,
+    "end": 453.20000000000005,
+    "text": "Don't start by editing code."
+  },
+  {
+    "start": 453.20000000000005,
+    "end": 454.92,
+    "text": "Just start by asking questions about the code base."
+  },
+  {
+    "start": 454.92,
+    "end": 457.04,
+    "text": "And that'll teach people how to prompt."
+  },
+  {
+    "start": 457.04,
+    "end": 460.40000000000003,
+    "text": "And it'll start teaching on this boundary of like, what can Quad Code do?"
+  },
+  {
+    "start": 460.40000000000003,
+    "end": 464.20000000000005,
+    "text": "What is it capable of versus what do you need to hold this hand with a little bit more?"
+  },
+  {
+    "start": 464.20000000000005,
+    "end": 465.20000000000005,
+    "text": "What can be one-shoted?"
+  },
+  {
+    "start": 465.20000000000005,
+    "end": 466.20000000000005,
+    "text": "What can be two-shoted?"
+  },
+  {
+    "start": 466.20000000000005,
+    "end": 467.20000000000005,
+    "text": "Three-shoted?"
+  },
+  {
+    "start": 467.20000000000005,
+    "end": 472.6,
+    "text": "What do you need to use interactive mode for in a REPL?"
+  },
+  {
+    "start": 472.6,
+    "end": 476.08000000000004,
+    "text": "If you're pretty comfortable with Q&A, you can dive into editing code."
+  },
+  {
+    "start": 476.08000000000004,
+    "end": 477.96000000000004,
+    "text": "This is the next thing."
+  },
+  {
+    "start": 477.96000000000004,
+    "end": 484.24,
+    "text": "And the cool thing about any sort of agentic, like using an LM in an agentic way is you"
+  },
+  {
+    "start": 484.24,
+    "end": 488.16,
+    "text": "give it tools and it's just like magic wood, figures out how to use the tools."
+  },
+  {
+    "start": 488.16,
+    "end": 490.36,
+    "text": "And with Quad Code, we give it a pretty small set of tools."
+  },
+  {
+    "start": 490.36,
+    "end": 491.8,
+    "text": "It's not a lot."
+  },
+  {
+    "start": 491.8,
+    "end": 493.8,
+    "text": "And so it has a tool to edit files."
+  },
+  {
+    "start": 493.8,
+    "end": 495.68,
+    "text": "It has a tool to run bash commands."
+  },
+  {
+    "start": 495.68,
+    "end": 497.52000000000004,
+    "text": "It has a tool to search files."
+  },
+  {
+    "start": 497.52000000000004,
+    "end": 501.56,
+    "text": "And it'll string these together to explore the code, brainstorm."
+  },
+  {
+    "start": 501.56,
+    "end": 504.12,
+    "text": "And then finally make edits."
+  },
+  {
+    "start": 504.12,
+    "end": 506.78000000000003,
+    "text": "And you don't have to prompt it specifically to use this tool and this tool and this"
+  },
+  {
+    "start": 506.78000000000003,
+    "end": 507.78000000000003,
+    "text": "tool."
+  },
+  {
+    "start": 507.78000000000003,
+    "end": 509.64,
+    "text": "You just say, you know, do this thing and it'll figure out how to do it."
+  },
+  {
+    "start": 509.64,
+    "end": 511.12,
+    "text": "It'll string it together in the right way."
+  },
+  {
+    "start": 511.12,
+    "end": 517.24,
+    "text": "That makes sense for Quad Code."
+  },
+  {
+    "start": 517.24,
+    "end": 518.52,
+    "text": "There's a lot of ways to use this."
+  },
+  {
+    "start": 518.52,
+    "end": 524.12,
+    "text": "Something I like to do sometimes is before having Quad jump in to write code, I'll ask"
+  },
+  {
+    "start": 524.12,
+    "end": 527.32,
+    "text": "it to brainstorm a little bit or make a plan."
+  },
+  {
+    "start": 527.32,
+    "end": 528.76,
+    "text": "This is something we highly recommend."
+  },
+  {
+    "start": 528.76,
+    "end": 533.28,
+    "text": "And something I see sometimes is people, you know, they take Quad Code and they ask it,"
+  },
+  {
+    "start": 533.28,
+    "end": 536.88,
+    "text": "hey, implement this enormous like 3000-wine feature."
+  },
+  {
+    "start": 536.88,
+    "end": 539.3199999999999,
+    "text": "And sometimes it gets this right on the first shot."
+  },
+  {
+    "start": 539.3199999999999,
+    "end": 542.36,
+    "text": "But sometimes what happens is the thing that a build is not at all the thing that you"
+  },
+  {
+    "start": 542.36,
+    "end": 543.36,
+    "text": "want it."
+  },
+  {
+    "start": 543.36,
+    "end": 547.92,
+    "text": "And the easiest way to get the result you want is ask it to think first."
+  },
+  {
+    "start": 547.92,
+    "end": 549.16,
+    "text": "So brainstorm ideas."
+  },
+  {
+    "start": 549.16,
+    "end": 553.48,
+    "text": "Make a plan run it by me as for approval before you write code."
+  },
+  {
+    "start": 553.48,
+    "end": 554.84,
+    "text": "And you don't have to use plan mode."
+  },
+  {
+    "start": 554.84,
+    "end": 556.84,
+    "text": "You don't have to use any special tools to do this."
+  },
+  {
+    "start": 556.84,
+    "end": 559.72,
+    "text": "What you have to do is ask log and it'll know to do this."
+  },
+  {
+    "start": 559.72,
+    "end": 562.1600000000001,
+    "text": "So just say before you write code, make a plan."
+  },
+  {
+    "start": 562.1600000000001,
+    "end": 565.2,
+    "text": "That's it."
+  },
+  {
+    "start": 565.2,
+    "end": 567.6800000000001,
+    "text": "This is also, I wanted to think with this one, this commit push for you."
+  },
+  {
+    "start": 567.6800000000001,
+    "end": 569.9200000000001,
+    "text": "This is a really common incantation that I use."
+  },
+  {
+    "start": 569.9200000000001,
+    "end": 572.84,
+    "text": "There's nothing special about it, but Quad is kind of smart enough to interpret this."
+  },
+  {
+    "start": 572.84,
+    "end": 575.52,
+    "text": "So it'll make a commit, it'll push it to the branch, make a branch, and then make"
+  },
+  {
+    "start": 575.52,
+    "end": 577.32,
+    "text": "a pull request from Young GitHub."
+  },
+  {
+    "start": 577.32,
+    "end": 578.48,
+    "text": "You don't have to explain anything."
+  },
+  {
+    "start": 578.48,
+    "end": 581.2,
+    "text": "It'll look through the code, it'll look through the history, it'll look through the"
+  },
+  {
+    "start": 581.2,
+    "end": 584.5600000000001,
+    "text": "Git log by itself to figure out the commit format and all the stuff."
+  },
+  {
+    "start": 584.56,
+    "end": 588.4,
+    "text": "And it'll make the commit and push it the right way."
+  },
+  {
+    "start": 588.4,
+    "end": 592.16,
+    "text": "Again, we're not system promising to do this, it just knows how to do this."
+  },
+  {
+    "start": 592.16,
+    "end": 596.1999999999999,
+    "text": "The model was good."
+  },
+  {
+    "start": 596.1999999999999,
+    "end": 600.1999999999999,
+    "text": "As you get a little bit more advanced, you're going to want to start to plug in your team's"
+  },
+  {
+    "start": 600.1999999999999,
+    "end": 601.1999999999999,
+    "text": "tools."
+  },
+  {
+    "start": 601.1999999999999,
+    "end": 603.4399999999999,
+    "text": "And this is where Quad code starts to really shine."
+  },
+  {
+    "start": 603.4399999999999,
+    "end": 604.88,
+    "text": "And there's generally two kinds of tools."
+  },
+  {
+    "start": 604.88,
+    "end": 606.3599999999999,
+    "text": "So one is bash tools."
+  },
+  {
+    "start": 606.3599999999999,
+    "end": 610.88,
+    "text": "And an example of this, I just made up this like, burly CLI, this isn't a real thing."
+  },
+  {
+    "start": 610.88,
+    "end": 613.0799999999999,
+    "text": "But you can say use this CLI to do something."
+  },
+  {
+    "start": 613.08,
+    "end": 614.72,
+    "text": "And you can tell Quad code about this."
+  },
+  {
+    "start": 614.72,
+    "end": 618.4000000000001,
+    "text": "And you can tell it to use, for example, like, dash dash help to figure out how to use"
+  },
+  {
+    "start": 618.4000000000001,
+    "end": 619.4000000000001,
+    "text": "it."
+  },
+  {
+    "start": 619.4000000000001,
+    "end": 620.88,
+    "text": "And this is efficient."
+  },
+  {
+    "start": 620.88,
+    "end": 624.1600000000001,
+    "text": "If you friend yourself using it a lot, you can also dump this into your CLI MD, which"
+  },
+  {
+    "start": 624.1600000000001,
+    "end": 625.32,
+    "text": "we'll talk about in a bit."
+  },
+  {
+    "start": 625.32,
+    "end": 627.2800000000001,
+    "text": "So Quad can remember this across sessions."
+  },
+  {
+    "start": 627.2800000000001,
+    "end": 631.32,
+    "text": "But this is a common pattern we follow at Anthropic, and we see external customers use"
+  },
+  {
+    "start": 631.32,
+    "end": 632.32,
+    "text": "too."
+  },
+  {
+    "start": 632.32,
+    "end": 635.0,
+    "text": "And same thing with MCP."
+  },
+  {
+    "start": 635.0,
+    "end": 637.5200000000001,
+    "text": "Quad code can use bash tools, they can use MCP tools."
+  },
+  {
+    "start": 637.5200000000001,
+    "end": 639.2800000000001,
+    "text": "So just tell it about the tools."
+  },
+  {
+    "start": 639.2800000000001,
+    "end": 642.2800000000001,
+    "text": "And you can add the MCP tool, and you can tell it how to use it."
+  },
+  {
+    "start": 642.28,
+    "end": 645.16,
+    "text": "And it'll just start using it."
+  },
+  {
+    "start": 645.16,
+    "end": 650.04,
+    "text": "And this is extremely powerful, because when you start to use code on a new code base,"
+  },
+  {
+    "start": 650.04,
+    "end": 651.88,
+    "text": "you can just give it all of your tools."
+  },
+  {
+    "start": 651.88,
+    "end": 654.76,
+    "text": "All the tools your team already uses for this code base."
+  },
+  {
+    "start": 654.76,
+    "end": 662.36,
+    "text": "And Quad code can use it on your bath."
+  },
+  {
+    "start": 662.36,
+    "end": 665.3199999999999,
+    "text": "There's a few common workloads."
+  },
+  {
+    "start": 665.3199999999999,
+    "end": 666.88,
+    "text": "And this is the one that I talked about already."
+  },
+  {
+    "start": 666.88,
+    "end": 671.24,
+    "text": "So kind of do a little bit of exploration, do a little bit of planning, and ask me for"
+  },
+  {
+    "start": 671.32,
+    "end": 674.36,
+    "text": "confirmation before you start to write code."
+  },
+  {
+    "start": 674.36,
+    "end": 677.32,
+    "text": "These other two on the right are extremely powerful."
+  },
+  {
+    "start": 677.32,
+    "end": 682.52,
+    "text": "When Quad has some way to check its work, so for example, by writing unites or screenshoting"
+  },
+  {
+    "start": 682.52,
+    "end": 687.72,
+    "text": "and puppeteer or screenshoting the iOS simulator, then it can iterate."
+  },
+  {
+    "start": 687.72,
+    "end": 691.12,
+    "text": "And this is incredible, because if you give it, for example, a mock, and you say, build"
+  },
+  {
+    "start": 691.12,
+    "end": 693.96,
+    "text": "this web UI, it'll get it pretty good."
+  },
+  {
+    "start": 693.96,
+    "end": 698.16,
+    "text": "But if you had to iterate two or three times, often it gets it almost perfect."
+  },
+  {
+    "start": 698.16,
+    "end": 703.0,
+    "text": "So the trick is give it some sort of tool that it can use for feedback to check its work."
+  },
+  {
+    "start": 703.0,
+    "end": 707.28,
+    "text": "And then based on that, it will iterate by itself, and you're going to get a much better result."
+  },
+  {
+    "start": 707.28,
+    "end": 711.9599999999999,
+    "text": "So whatever your domain is, if it's unites or integration test or screenshots for apps"
+  },
+  {
+    "start": 711.9599999999999,
+    "end": 714.52,
+    "text": "or web or anything, just give it a way to see its result."
+  },
+  {
+    "start": 714.52,
+    "end": 720.6,
+    "text": "And it'll iterate and get better."
+  },
+  {
+    "start": 720.6,
+    "end": 721.8,
+    "text": "So these are the next steps."
+  },
+  {
+    "start": 721.8,
+    "end": 725.3199999999999,
+    "text": "Teach a quad how to use your tools and figure out the right workflow."
+  },
+  {
+    "start": 725.32,
+    "end": 729.12,
+    "text": "If you want Quad to jump in a code, if you wanted to brainstorm a little bit and make a plan,"
+  },
+  {
+    "start": 729.12,
+    "end": 731.5600000000001,
+    "text": "if you wanted to iterate, kind of have some sense of that."
+  },
+  {
+    "start": 731.5600000000001,
+    "end": 737.6800000000001,
+    "text": "So you know how to prompt Quad to do what you want."
+  },
+  {
+    "start": 737.6800000000001,
+    "end": 742.32,
+    "text": "As you go deeper, beyond tools, you want to start to give Quad more context."
+  },
+  {
+    "start": 742.32,
+    "end": 744.72,
+    "text": "And the more context, the smarter the decisions will be."
+  },
+  {
+    "start": 744.72,
+    "end": 747.44,
+    "text": "Because as an engineer working in a code base, you have a ton of context in your head"
+  },
+  {
+    "start": 747.44,
+    "end": 751.12,
+    "text": "about your systems and all the history and everything else."
+  },
+  {
+    "start": 751.12,
+    "end": 753.8000000000001,
+    "text": "So there's different ways to give this to Quad."
+  },
+  {
+    "start": 753.8,
+    "end": 757.3599999999999,
+    "text": "And as you give Quad more context, it will do better."
+  },
+  {
+    "start": 757.3599999999999,
+    "end": 759.12,
+    "text": "There's different ways to do this."
+  },
+  {
+    "start": 759.12,
+    "end": 762.0799999999999,
+    "text": "The simplest one is what we call Quad MD."
+  },
+  {
+    "start": 762.0799999999999,
+    "end": 765.24,
+    "text": "And Quad.MD is the special file name."
+  },
+  {
+    "start": 765.24,
+    "end": 768.0,
+    "text": "The simplest way to put it is in the project route."
+  },
+  {
+    "start": 768.0,
+    "end": 770.56,
+    "text": "So the same director, you start Quad in."
+  },
+  {
+    "start": 770.56,
+    "end": 771.76,
+    "text": "Put a Quad MD in there."
+  },
+  {
+    "start": 771.76,
+    "end": 775.24,
+    "text": "And that'll get automatically read into context at the start of every session."
+  },
+  {
+    "start": 775.24,
+    "end": 780.0,
+    "text": "And essentially, the first user turn will include the Quad MD."
+  },
+  {
+    "start": 780.0,
+    "end": 782.32,
+    "text": "You can also have a local Quad MD."
+  },
+  {
+    "start": 782.32,
+    "end": 785.52,
+    "text": "And this one, you don't usually check into source control."
+  },
+  {
+    "start": 785.52,
+    "end": 788.96,
+    "text": "So Quad MD, you should check into source control, share with your team"
+  },
+  {
+    "start": 788.96,
+    "end": 791.96,
+    "text": "so that you can write it once and share it with your team."
+  },
+  {
+    "start": 791.96,
+    "end": 793.52,
+    "text": "This one, you don't check in."
+  },
+  {
+    "start": 793.52,
+    "end": 795.52,
+    "text": "It's just for you."
+  },
+  {
+    "start": 795.52,
+    "end": 798.4,
+    "text": "The kinds of things you put in Quad MD, it's like common bash commands,"
+  },
+  {
+    "start": 798.4,
+    "end": 803.28,
+    "text": "common MCP tools, architectural decisions, important files,"
+  },
+  {
+    "start": 803.28,
+    "end": 807.28,
+    "text": "anything that you would kind of typically need to know in order to work in this code base."
+  },
+  {
+    "start": 807.28,
+    "end": 808.6,
+    "text": "Try to keep it pretty short."
+  },
+  {
+    "start": 808.6,
+    "end": 811.72,
+    "text": "Because if it gets too long, it's just going to use up a bunch of context."
+  },
+  {
+    "start": 811.72,
+    "end": 813.32,
+    "text": "And it's usually not that useful."
+  },
+  {
+    "start": 813.32,
+    "end": 815.36,
+    "text": "So just try to keep it as short as you can."
+  },
+  {
+    "start": 815.36,
+    "end": 819.76,
+    "text": "And for example, in our code base, we have common bash commands."
+  },
+  {
+    "start": 819.76,
+    "end": 820.8000000000001,
+    "text": "We have a style guide."
+  },
+  {
+    "start": 820.8000000000001,
+    "end": 823.84,
+    "text": "We have a few core files, kind of things like that."
+  },
+  {
+    "start": 823.84,
+    "end": 827.6,
+    "text": "All the other Quad MDs, you can put them in other nested child directories."
+  },
+  {
+    "start": 827.6,
+    "end": 830.72,
+    "text": "And Quad will pull them in on-demand."
+  },
+  {
+    "start": 830.72,
+    "end": 834.2,
+    "text": "So these are the Quad MDs that will get pulled in automatically."
+  },
+  {
+    "start": 834.2,
+    "end": 837.44,
+    "text": "But then also, you can put in put Quad MDs in nested directories."
+  },
+  {
+    "start": 837.44,
+    "end": 843.4000000000001,
+    "text": "And those will get automatically pulled when Quad works in those directories."
+  },
+  {
+    "start": 843.4000000000001,
+    "end": 847.32,
+    "text": "And of course, if your company maybe you want a Quad MD that shared across all the"
+  },
+  {
+    "start": 847.32,
+    "end": 850.2,
+    "text": "different code bases and you want to manage it on behalf of your users,"
+  },
+  {
+    "start": 850.2,
+    "end": 853.48,
+    "text": "and you can put in your enterprise route, and that'll get pulled in automatically."
+  },
+  {
+    "start": 857.5600000000001,
+    "end": 859.08,
+    "text": "There's a ton of ways to pull in context."
+  },
+  {
+    "start": 859.08,
+    "end": 861.6,
+    "text": "I actually had a lot of trouble putting this slide together,"
+  },
+  {
+    "start": 861.6,
+    "end": 864.5200000000001,
+    "text": "just to communicate the breadth of ways you can do this."
+  },
+  {
+    "start": 864.5200000000001,
+    "end": 867.2,
+    "text": "But Quad MD is pulled in automatically."
+  },
+  {
+    "start": 867.2,
+    "end": 868.5200000000001,
+    "text": "You can also use Flash commands."
+  },
+  {
+    "start": 868.5200000000001,
+    "end": 871.88,
+    "text": "So this is dot-quad-sflash-commands, and this can be in your home directory,"
+  },
+  {
+    "start": 871.88,
+    "end": 873.4000000000001,
+    "text": "or it can be checked into your project."
+  },
+  {
+    "start": 873.4000000000001,
+    "end": 875.6400000000001,
+    "text": "And this is for Flash commands."
+  },
+  {
+    "start": 875.6400000000001,
+    "end": 883.6,
+    "text": "And over here, we have a few examples of the Flash commands that we have in Quad Code itself."
+  },
+  {
+    "start": 883.6,
+    "end": 888.24,
+    "text": "And so for example, if you're in the Quad Code repo, and you see issues getting labeled,"
+  },
+  {
+    "start": 888.24,
+    "end": 889.8000000000001,
+    "text": "that's actually this workflow running here."
+  },
+  {
+    "start": 889.8000000000001,
+    "end": 892.1600000000001,
+    "text": "It's label GitHub issues."
+  },
+  {
+    "start": 892.1600000000001,
+    "end": 896.5200000000001,
+    "text": "And we have a GitHub action running, the same one we talked about this morning,"
+  },
+  {
+    "start": 896.52,
+    "end": 899.4,
+    "text": "where Quad Code will run this command, and it's just a Flash command."
+  },
+  {
+    "start": 899.4,
+    "end": 902.28,
+    "text": "It'll run, and it'll label the issues, so humans don't have to."
+  },
+  {
+    "start": 902.28,
+    "end": 903.96,
+    "text": "It just saves us a bunch of time."
+  },
+  {
+    "start": 903.96,
+    "end": 908.24,
+    "text": "And of course, you can add mentioned files to pull them into context."
+  },
+  {
+    "start": 908.24,
+    "end": 911.64,
+    "text": "And like I said before, Quad MD is in an S-to-directory,"
+  },
+  {
+    "start": 911.64,
+    "end": 913.68,
+    "text": "get pulled in when Quad works in that directory."
+  },
+  {
+    "start": 918.4,
+    "end": 923.04,
+    "text": "So give Quad more context, and it's definitely worth taking the time to tune context."
+  },
+  {
+    "start": 923.04,
+    "end": 927.24,
+    "text": "You can run it through a prompt-improver, consider who the context is for."
+  },
+  {
+    "start": 927.24,
+    "end": 930.16,
+    "text": "If you want to pull it in every time, if you want to pull it in on-demand,"
+  },
+  {
+    "start": 930.16,
+    "end": 933.16,
+    "text": "if you want to share it with a team, if it's a personal preference,"
+  },
+  {
+    "start": 933.16,
+    "end": 934.4,
+    "text": "definitely take the time to tune it."
+  },
+  {
+    "start": 934.4,
+    "end": 937.36,
+    "text": "This will improve performance dramatically if you do it right."
+  },
+  {
+    "start": 942.0799999999999,
+    "end": 945.36,
+    "text": "As you get more advanced, you're going to want to think about this,"
+  },
+  {
+    "start": 945.36,
+    "end": 948.4,
+    "text": "a little bit more, this kind of hierarchy of different ways to pull in everything."
+  },
+  {
+    "start": 948.4,
+    "end": 954.64,
+    "text": "So like not just Quad MD, but also config and kind of everything about Quad,"
+  },
+  {
+    "start": 954.64,
+    "end": 956.84,
+    "text": "you can pull in in this hierarchical way."
+  },
+  {
+    "start": 956.84,
+    "end": 960.0799999999999,
+    "text": "So projects are specific to your Git repo,"
+  },
+  {
+    "start": 960.0799999999999,
+    "end": 963.0,
+    "text": "and this you can check in or you can make it just for you."
+  },
+  {
+    "start": 963.0,
+    "end": 966.04,
+    "text": "You can also have global configs that are across all your projects,"
+  },
+  {
+    "start": 966.04,
+    "end": 968.04,
+    "text": "or you can have enterprise policies."
+  },
+  {
+    "start": 968.04,
+    "end": 971.04,
+    "text": "And this essentially a global config that you roll out for all of your employees,"
+  },
+  {
+    "start": 971.04,
+    "end": 972.52,
+    "text": "everyone on your team automatically."
+  },
+  {
+    "start": 974.52,
+    "end": 976.4,
+    "text": "And the slide is like pretty information dense,"
+  },
+  {
+    "start": 976.92,
+    "end": 978.84,
+    "text": "but the point is this applies to a lot of stuff."
+  },
+  {
+    "start": 978.84,
+    "end": 981.68,
+    "text": "So you can do this for splash commands, you can do it for permissions."
+  },
+  {
+    "start": 981.68,
+    "end": 986.16,
+    "text": "So for example, if you have a batch command that you would run for all your employees,"
+  },
+  {
+    "start": 986.16,
+    "end": 989.0,
+    "text": "like all your employees use this like test command, for example."
+  },
+  {
+    "start": 989.0,
+    "end": 992.92,
+    "text": "You can actually just check it into this enterprise policies file,"
+  },
+  {
+    "start": 992.92,
+    "end": 995.0,
+    "text": "and then any employee when they run this command,"
+  },
+  {
+    "start": 995.0,
+    "end": 997.72,
+    "text": "it will be auto-approved, which is pretty convenient."
+  },
+  {
+    "start": 997.72,
+    "end": 999.4399999999999,
+    "text": "And you can also use this to block commands."
+  },
+  {
+    "start": 999.4399999999999,
+    "end": 1002.72,
+    "text": "So for example, let's say there's a URL that should never be fetched,"
+  },
+  {
+    "start": 1002.72,
+    "end": 1005.8,
+    "text": "just add it to this config, and that'll make it so an employee"
+  },
+  {
+    "start": 1005.8,
+    "end": 1010.0,
+    "text": "cannot override it, and that that your role can never be fetched."
+  },
+  {
+    "start": 1010.0,
+    "end": 1013.3599999999999,
+    "text": "So pretty convenient both to unblock people and also just to keep your code base safe."
+  },
+  {
+    "start": 1015.0799999999999,
+    "end": 1018.12,
+    "text": "And then same thing for MCP servers, have a MCP JSON file,"
+  },
+  {
+    "start": 1018.12,
+    "end": 1022.3599999999999,
+    "text": "check it into the code base that way anytime someone runs quad code in your code base,"
+  },
+  {
+    "start": 1022.3599999999999,
+    "end": 1025.24,
+    "text": "they'll be prompted to install the MCP servers and share it with the team."
+  },
+  {
+    "start": 1030.12,
+    "end": 1031.48,
+    "text": "If you're not sure which of these to use,"
+  },
+  {
+    "start": 1031.48,
+    "end": 1033.3999999999999,
+    "text": "this is like a kind of an insane matrix,"
+  },
+  {
+    "start": 1033.4,
+    "end": 1036.52,
+    "text": "because we support a lot of stuff, and engineer workflows are very flexible"
+  },
+  {
+    "start": 1036.52,
+    "end": 1039.0800000000002,
+    "text": "and every company is different, so we kind of want to support everything."
+  },
+  {
+    "start": 1039.0800000000002,
+    "end": 1040.8400000000001,
+    "text": "So if you're not sure how to get started,"
+  },
+  {
+    "start": 1040.8400000000001,
+    "end": 1043.4,
+    "text": "I would recommend start with shared project context."
+  },
+  {
+    "start": 1044.4,
+    "end": 1046.64,
+    "text": "You write this once, and then you share it with everyone on the team,"
+  },
+  {
+    "start": 1046.64,
+    "end": 1049.8000000000002,
+    "text": "and you get this kind of network effect where someone does a little bit of work"
+  },
+  {
+    "start": 1049.8000000000002,
+    "end": 1051.3200000000002,
+    "text": "and everyone on the team benefits."
+  },
+  {
+    "start": 1055.0400000000002,
+    "end": 1058.0,
+    "text": "There's a lot of tools built into Quad to manage this."
+  },
+  {
+    "start": 1058.0,
+    "end": 1060.2800000000002,
+    "text": "So as an example, if you run slash memory,"
+  },
+  {
+    "start": 1060.2800000000002,
+    "end": 1063.3600000000001,
+    "text": "you can see all the different memory files that are getting pulled in."
+  },
+  {
+    "start": 1063.36,
+    "end": 1066.4799999999998,
+    "text": "So maybe I have an enterprise policy, I have my user memory,"
+  },
+  {
+    "start": 1066.4799999999998,
+    "end": 1070.24,
+    "text": "I have project quad Md, and then maybe there's an nested quad Md."
+  },
+  {
+    "start": 1070.24,
+    "end": 1072.08,
+    "text": "That's only pulled in for certain directories."
+  },
+  {
+    "start": 1074.08,
+    "end": 1076.08,
+    "text": "And then similarly, when you do slash memory,"
+  },
+  {
+    "start": 1076.08,
+    "end": 1077.8799999999999,
+    "text": "you can edit particular memory files,"
+  },
+  {
+    "start": 1077.8799999999999,
+    "end": 1079.6399999999999,
+    "text": "when you type pound sign to remember something,"
+  },
+  {
+    "start": 1079.6399999999999,
+    "end": 1081.6399999999999,
+    "text": "you can pick which memory you wanted to go to."
+  },
+  {
+    "start": 1086.32,
+    "end": 1087.4399999999998,
+    "text": "So yeah, that's the next step."
+  },
+  {
+    "start": 1087.4399999999998,
+    "end": 1091.84,
+    "text": "Take the time to configure Quad Md, MCP servers,"
+  },
+  {
+    "start": 1091.84,
+    "end": 1094.4399999999998,
+    "text": "all the stuff that your team uses so that you can use it once,"
+  },
+  {
+    "start": 1094.4399999999998,
+    "end": 1096.52,
+    "text": "configure it once, and then share it with everyone."
+  },
+  {
+    "start": 1099.3999999999999,
+    "end": 1103.36,
+    "text": "An example of this is in our apps repo for Anthropic."
+  },
+  {
+    "start": 1103.36,
+    "end": 1107.8799999999999,
+    "text": "This is like the repo that we have all of our web and apps code in."
+  },
+  {
+    "start": 1107.8799999999999,
+    "end": 1111.28,
+    "text": "There's a puppeteer MCP server, and we share this with the team."
+  },
+  {
+    "start": 1111.28,
+    "end": 1112.8,
+    "text": "And there's a MCP JSON check then."
+  },
+  {
+    "start": 1112.8,
+    "end": 1115.6399999999999,
+    "text": "So any engineer working that repo can use puppeteer"
+  },
+  {
+    "start": 1115.6399999999999,
+    "end": 1117.08,
+    "text": "in order to pilot and to went to us"
+  },
+  {
+    "start": 1117.08,
+    "end": 1119.04,
+    "text": "and to screenshot automatically and iterate"
+  },
+  {
+    "start": 1119.04,
+    "end": 1121.32,
+    "text": "so that every engineer doesn't have to install with themselves."
+  },
+  {
+    "start": 1122.28,
+    "end": 1123.6399999999999,
+    "text": "This is a talk about pro tips."
+  },
+  {
+    "start": 1123.6399999999999,
+    "end": 1126.84,
+    "text": "I just want to take a quick interview to talk about some common key bindings"
+  },
+  {
+    "start": 1126.84,
+    "end": 1127.8,
+    "text": "that people may not know."
+  },
+  {
+    "start": 1127.8,
+    "end": 1129.6,
+    "text": "It's very hard to build for terminal."
+  },
+  {
+    "start": 1129.6,
+    "end": 1130.84,
+    "text": "It's also very fun."
+  },
+  {
+    "start": 1130.84,
+    "end": 1133.84,
+    "text": "It feels like rediscovering this new design language."
+  },
+  {
+    "start": 1133.84,
+    "end": 1136.9199999999998,
+    "text": "But something about terminals, it's extremely minimal."
+  },
+  {
+    "start": 1136.9199999999998,
+    "end": 1140.08,
+    "text": "And so sometimes it's hard to discover these key bindings."
+  },
+  {
+    "start": 1140.08,
+    "end": 1141.9199999999998,
+    "text": "And here's just a quick reference sheet."
+  },
+  {
+    "start": 1141.9199999999998,
+    "end": 1145.72,
+    "text": "So anytime you can hit Shift tab to accept edits,"
+  },
+  {
+    "start": 1145.72,
+    "end": 1148.52,
+    "text": "and this switches you into auto-accept edits mode."
+  },
+  {
+    "start": 1148.52,
+    "end": 1150.32,
+    "text": "So if you're using a script,"
+  },
+  {
+    "start": 1150.32,
+    "end": 1151.8,
+    "text": "this switches you into auto-accept edits mode."
+  },
+  {
+    "start": 1151.8,
+    "end": 1153.72,
+    "text": "So bash commands don't need approval,"
+  },
+  {
+    "start": 1153.72,
+    "end": 1155.28,
+    "text": "but edits are auto-accepted."
+  },
+  {
+    "start": 1155.28,
+    "end": 1158.48,
+    "text": "And you can always ask quad to undo them later."
+  },
+  {
+    "start": 1158.48,
+    "end": 1160.76,
+    "text": "For example, I'll do this if I know quad's on the ray track,"
+  },
+  {
+    "start": 1160.76,
+    "end": 1163.1599999999999,
+    "text": "or if it's writing unit tests and iterating on tests."
+  },
+  {
+    "start": 1163.1599999999999,
+    "end": 1165.2,
+    "text": "I'll usually just switch into auto-accept mode."
+  },
+  {
+    "start": 1165.2,
+    "end": 1168.84,
+    "text": "So I don't have to OK every single edit."
+  },
+  {
+    "start": 1168.84,
+    "end": 1170.6399999999999,
+    "text": "Anytime you want quad to remember something,"
+  },
+  {
+    "start": 1170.6399999999999,
+    "end": 1173.4399999999998,
+    "text": "so for example, if it's not using a tool correctly,"
+  },
+  {
+    "start": 1173.4399999999998,
+    "end": 1175.2,
+    "text": "and you want it to use it correctly from then on,"
+  },
+  {
+    "start": 1175.2,
+    "end": 1177.8,
+    "text": "just type the pound sign and then tell it what to remember."
+  },
+  {
+    "start": 1177.8,
+    "end": 1179.32,
+    "text": "And it'll remember it will incorporate it"
+  },
+  {
+    "start": 1179.32,
+    "end": 1182.36,
+    "text": "into quad MD automatically."
+  },
+  {
+    "start": 1182.36,
+    "end": 1184.08,
+    "text": "If you ever want to drop down to bash mode,"
+  },
+  {
+    "start": 1184.08,
+    "end": 1186.72,
+    "text": "so just run a bash command, you can hit the exclamation mark"
+  },
+  {
+    "start": 1186.72,
+    "end": 1188.52,
+    "text": "and type in your command that'll run locally,"
+  },
+  {
+    "start": 1188.52,
+    "end": 1191.0,
+    "text": "but that also goes into the context window."
+  },
+  {
+    "start": 1191.0,
+    "end": 1194.12,
+    "text": "So quad will see it on the next turn."
+  },
+  {
+    "start": 1194.12,
+    "end": 1195.6399999999999,
+    "text": "And this is pretty good for long-running commands,"
+  },
+  {
+    "start": 1195.6399999999999,
+    "end": 1197.08,
+    "text": "if you know exactly what you want to do,"
+  },
+  {
+    "start": 1197.08,
+    "end": 1199.3999999999999,
+    "text": "or any command that you want to get into context."
+  },
+  {
+    "start": 1199.3999999999999,
+    "end": 1203.32,
+    "text": "And quad will see the command and the output."
+  },
+  {
+    "start": 1203.32,
+    "end": 1205.52,
+    "text": "You can add mentioned thousand folders."
+  },
+  {
+    "start": 1205.52,
+    "end": 1208.72,
+    "text": "Anytime you can hit escape to stop what quad is doing,"
+  },
+  {
+    "start": 1208.72,
+    "end": 1210.08,
+    "text": "no matter what quad is doing, you can always"
+  },
+  {
+    "start": 1210.08,
+    "end": 1211.2,
+    "text": "safely hit escape."
+  },
+  {
+    "start": 1211.2,
+    "end": 1212.4,
+    "text": "It's not going to corrupt the session."
+  },
+  {
+    "start": 1212.4,
+    "end": 1214.16,
+    "text": "It's not going to mess anything up."
+  },
+  {
+    "start": 1214.16,
+    "end": 1215.68,
+    "text": "So maybe quad is doing a file edit."
+  },
+  {
+    "start": 1215.68,
+    "end": 1216.44,
+    "text": "I'll hit escape."
+  },
+  {
+    "start": 1216.44,
+    "end": 1218.08,
+    "text": "I'll tell it what to do differently."
+  },
+  {
+    "start": 1218.08,
+    "end": 1220.2,
+    "text": "Or maybe it suggested a 20-line edit."
+  },
+  {
+    "start": 1220.2,
+    "end": 1222.2,
+    "text": "And I'm like, actually, 19 of these lines look perfect,"
+  },
+  {
+    "start": 1222.2,
+    "end": 1223.96,
+    "text": "but one line you should change."
+  },
+  {
+    "start": 1223.96,
+    "end": 1224.6000000000001,
+    "text": "I'll hit escape."
+  },
+  {
+    "start": 1224.6000000000001,
+    "end": 1225.3600000000001,
+    "text": "I'll tell it that."
+  },
+  {
+    "start": 1225.3600000000001,
+    "end": 1229.16,
+    "text": "And then I'll tell it to redo that."
+  },
+  {
+    "start": 1229.16,
+    "end": 1232.16,
+    "text": "You can hit escape twice to jump back in history."
+  },
+  {
+    "start": 1232.16,
+    "end": 1233.88,
+    "text": "And then after you're done with the session,"
+  },
+  {
+    "start": 1233.88,
+    "end": 1236.08,
+    "text": "you can start quad with a resume to resume that session,"
+  },
+  {
+    "start": 1236.08,
+    "end": 1240.24,
+    "text": "if you want, or dash dash, continue."
+  },
+  {
+    "start": 1240.24,
+    "end": 1242.72,
+    "text": "And then anytime if you want to see more output, hit control"
+  },
+  {
+    "start": 1242.72,
+    "end": 1244.96,
+    "text": "r. And that'll show you the entire output,"
+  },
+  {
+    "start": 1244.96,
+    "end": 1247.1999999999998,
+    "text": "the same thing that Claude sees in its context window."
+  },
+  {
+    "start": 1253.6399999999999,
+    "end": 1256.1999999999998,
+    "text": "The next thing I want to talk about is the Claude code SDK."
+  },
+  {
+    "start": 1256.1999999999998,
+    "end": 1259.12,
+    "text": "So we talked about this at the top right after this."
+  },
+  {
+    "start": 1259.12,
+    "end": 1261.76,
+    "text": "Say it is doing a session, I think, just across the hallway."
+  },
+  {
+    "start": 1261.76,
+    "end": 1264.1999999999998,
+    "text": "And he's going to go super deep on the SDK."
+  },
+  {
+    "start": 1264.1999999999998,
+    "end": 1265.6799999999998,
+    "text": "If you had him played around with us,"
+  },
+  {
+    "start": 1265.68,
+    "end": 1268.6000000000001,
+    "text": "if you use the dash p flag and Claude,"
+  },
+  {
+    "start": 1268.6000000000001,
+    "end": 1270.24,
+    "text": "this is what the SDK is."
+  },
+  {
+    "start": 1270.24,
+    "end": 1271.6000000000001,
+    "text": "And we've been waiting a bunch of features"
+  },
+  {
+    "start": 1271.6000000000001,
+    "end": 1275.52,
+    "text": "over the last few weeks to make it even better."
+  },
+  {
+    "start": 1275.52,
+    "end": 1277.04,
+    "text": "So yeah, you can build on top of this."
+  },
+  {
+    "start": 1277.04,
+    "end": 1277.8,
+    "text": "You can do cool stuff."
+  },
+  {
+    "start": 1277.8,
+    "end": 1280.04,
+    "text": "This is exactly the thing that Claude code uses."
+  },
+  {
+    "start": 1280.04,
+    "end": 1282.88,
+    "text": "It's exactly the same SDK."
+  },
+  {
+    "start": 1282.88,
+    "end": 1285.3200000000002,
+    "text": "And so for example, something you can do is Claude dash p."
+  },
+  {
+    "start": 1285.3200000000002,
+    "end": 1288.3600000000001,
+    "text": "So this is the CLI SDK."
+  },
+  {
+    "start": 1288.3600000000001,
+    "end": 1290.0800000000002,
+    "text": "You can pass a prompt."
+  },
+  {
+    "start": 1290.0800000000002,
+    "end": 1291.5600000000002,
+    "text": "You can pass some allowed tools, which"
+  },
+  {
+    "start": 1291.5600000000002,
+    "end": 1294.16,
+    "text": "could include specific bash commands."
+  },
+  {
+    "start": 1294.16,
+    "end": 1295.76,
+    "text": "And you can tell which format you want."
+  },
+  {
+    "start": 1295.76,
+    "end": 1299.0800000000002,
+    "text": "So you might want JSON or you might want streaming JSON"
+  },
+  {
+    "start": 1299.0800000000002,
+    "end": 1301.28,
+    "text": "if you want to process this somehow."
+  },
+  {
+    "start": 1301.28,
+    "end": 1303.0,
+    "text": "So this is awesome for building on."
+  },
+  {
+    "start": 1303.0,
+    "end": 1305.1200000000001,
+    "text": "We use this in CI all the time."
+  },
+  {
+    "start": 1305.1200000000001,
+    "end": 1306.64,
+    "text": "We use this for incident response."
+  },
+  {
+    "start": 1306.64,
+    "end": 1308.64,
+    "text": "We use this in all sorts of pipelines."
+  },
+  {
+    "start": 1308.64,
+    "end": 1309.64,
+    "text": "So really convenient."
+  },
+  {
+    "start": 1309.64,
+    "end": 1311.16,
+    "text": "Just think of it as a unique utility."
+  },
+  {
+    "start": 1311.16,
+    "end": 1311.92,
+    "text": "You give it a prompt."
+  },
+  {
+    "start": 1311.92,
+    "end": 1313.0400000000002,
+    "text": "It gives you JSON."
+  },
+  {
+    "start": 1313.0400000000002,
+    "end": 1314.2,
+    "text": "You can use this in any way."
+  },
+  {
+    "start": 1314.2,
+    "end": 1314.96,
+    "text": "You can pipe into it."
+  },
+  {
+    "start": 1314.96,
+    "end": 1315.76,
+    "text": "You can pipe out of it."
+  },
+  {
+    "start": 1320.28,
+    "end": 1321.68,
+    "text": "The piping is also pretty cool."
+  },
+  {
+    "start": 1321.68,
+    "end": 1324.0800000000002,
+    "text": "So you can use, like, for example, Git status."
+  },
+  {
+    "start": 1324.56,
+    "end": 1328.52,
+    "text": "And pipe this in and use JQ to select the result."
+  },
+  {
+    "start": 1328.52,
+    "end": 1330.12,
+    "text": "The combinations are endless."
+  },
+  {
+    "start": 1330.12,
+    "end": 1331.36,
+    "text": "And it's sort of this new idea."
+  },
+  {
+    "start": 1331.36,
+    "end": 1333.8799999999999,
+    "text": "It's like a super intelligent, unique utility."
+  },
+  {
+    "start": 1333.8799999999999,
+    "end": 1336.4399999999998,
+    "text": "And I think we barely scratch the surface of how to use this."
+  },
+  {
+    "start": 1336.4399999999998,
+    "end": 1338.96,
+    "text": "We're just figuring this out."
+  },
+  {
+    "start": 1338.96,
+    "end": 1342.36,
+    "text": "You can read from like a GCP bucket, read a giant log"
+  },
+  {
+    "start": 1342.36,
+    "end": 1344.24,
+    "text": "and pipe it in and tell Claude to figure out"
+  },
+  {
+    "start": 1344.24,
+    "end": 1346.48,
+    "text": "what's interesting about this log."
+  },
+  {
+    "start": 1346.48,
+    "end": 1350.0,
+    "text": "You can fetch data from this entry CLI."
+  },
+  {
+    "start": 1350.0,
+    "end": 1352.08,
+    "text": "You can also pipe it in and have Claude do something."
+  },
+  {
+    "start": 1354.36,
+    "end": 1360.9199999999998,
+    "text": "The final thing, and this is probably the most advanced use"
+  },
+  {
+    "start": 1360.9199999999998,
+    "end": 1363.0,
+    "text": "cases we see, I'm sort of a Claude normie."
+  },
+  {
+    "start": 1363.0,
+    "end": 1365.84,
+    "text": "So I'll have usually one Claude running at a time."
+  },
+  {
+    "start": 1365.84,
+    "end": 1367.6399999999999,
+    "text": "And maybe I'll have a few terminal tabs"
+  },
+  {
+    "start": 1367.6399999999999,
+    "end": 1369.8,
+    "text": "for a few different repos running at a time."
+  },
+  {
+    "start": 1369.8,
+    "end": 1373.28,
+    "text": "When I look at power users in and out of Anthropic,"
+  },
+  {
+    "start": 1373.28,
+    "end": 1375.6799999999998,
+    "text": "almost always they're going to have SSH sessions."
+  },
+  {
+    "start": 1375.6799999999998,
+    "end": 1379.3999999999999,
+    "text": "They'll have T-mux tunnels into their Claude sessions."
+  },
+  {
+    "start": 1379.3999999999999,
+    "end": 1381.76,
+    "text": "They're going to have a bunch of checkouts of the same repo"
+  },
+  {
+    "start": 1381.76,
+    "end": 1384.64,
+    "text": "so that they can run a bunch of Claude's in parallel in that repo."
+  },
+  {
+    "start": 1384.64,
+    "end": 1387.12,
+    "text": "Or they're using git work trees to have some kind of isolation"
+  },
+  {
+    "start": 1387.12,
+    "end": 1388.56,
+    "text": "as they do this."
+  },
+  {
+    "start": 1388.56,
+    "end": 1390.76,
+    "text": "And we're actively working on making this easier to use."
+  },
+  {
+    "start": 1390.76,
+    "end": 1394.72,
+    "text": "But for now, these are some ideas for how"
+  },
+  {
+    "start": 1394.72,
+    "end": 1396.8799999999999,
+    "text": "to do more work in parallel with Claude."
+  },
+  {
+    "start": 1396.8799999999999,
+    "end": 1400.08,
+    "text": "You can run as many sessions as you want."
+  },
+  {
+    "start": 1400.08,
+    "end": 1401.8,
+    "text": "And there's a lot that you can get done in parallel."
+  },
+  {
+    "start": 1404.8799999999999,
+    "end": 1406.24,
+    "text": "So yeah, that's it."
+  },
+  {
+    "start": 1406.24,
+    "end": 1408.92,
+    "text": "I wanted to also leave some time for Q&A."
+  },
+  {
+    "start": 1408.92,
+    "end": 1411.6000000000001,
+    "text": "So I think this is the last slide that I have."
+  },
+  {
+    "start": 1411.6000000000001,
+    "end": 1413.44,
+    "text": "And yeah, if folks have questions, there's"
+  },
+  {
+    "start": 1413.44,
+    "end": 1415.6000000000001,
+    "text": "Mike Sumbled sides."
+  },
+  {
+    "start": 1415.6000000000001,
+    "end": 1417.68,
+    "text": "And yeah, we'd love to answer any questions."
+  },
+  {
+    "start": 1418.04,
+    "end": 1419.1200000000001,
+    "text": "Hi."
+  },
+  {
+    "start": 1425.0800000000002,
+    "end": 1425.5600000000002,
+    "text": "What did one of you say was wrong?"
+  },
+  {
+    "start": 1425.5600000000002,
+    "end": 1426.76,
+    "text": "I was just curious,"
+  },
+  {
+    "start": 1426.76,
+    "end": 1428.5600000000002,
+    "text": "that would be fine."
+  },
+  {
+    "start": 1428.5600000000002,
+    "end": 1429.4,
+    "text": "Okay."
+  },
+  {
+    "start": 1429.4,
+    "end": 1430.5600000000002,
+    "text": "Thank you, Mike."
+  },
+  {
+    "start": 1439.0,
+    "end": 1440.3200000000002,
+    "text": "What else did the doctors say?"
+  },
+  {
+    "start": 1440.3200000000002,
+    "end": 1442.0,
+    "text": "Anyone here can qualify in the process?"
+  },
+  {
+    "start": 1442.0,
+    "end": 1442.3200000000002,
+    "text": "Great."
+  },
+  {
+    "start": 1442.3200000000002,
+    "end": 1443.72,
+    "text": "I can answer any questions."
+  },
+  {
+    "start": 1443.72,
+    "end": 1444.44,
+    "text": "You want to answer them."
+  },
+  {
+    "start": 1444.44,
+    "end": 1446.1200000000001,
+    "text": "Ben prepared the process."
+  },
+  {
+    "start": 1446.1200000000001,
+    "end": 1447.2,
+    "text": "Thanks."
+  },
+  {
+    "start": 1447.2,
+    "end": 1451.44,
+    "text": "the amendment for you of building it."
+  },
+  {
+    "start": 1451.44,
+    "end": 1455.2,
+    "text": "I think there's a lot of tricky parts."
+  },
+  {
+    "start": 1455.2,
+    "end": 1458.04,
+    "text": "I think one part that is especially tricky"
+  },
+  {
+    "start": 1458.04,
+    "end": 1461.68,
+    "text": "is the things that we do to make bash command safe."
+  },
+  {
+    "start": 1461.68,
+    "end": 1463.28,
+    "text": "Bash is inherently pretty dangerous,"
+  },
+  {
+    "start": 1463.28,
+    "end": 1466.24,
+    "text": "and it can change system state in unexpected ways."
+  },
+  {
+    "start": 1466.24,
+    "end": 1470.2,
+    "text": "But at the same time, if you have to manually"
+  },
+  {
+    "start": 1470.2,
+    "end": 1472.0,
+    "text": "approve every single bash command,"
+  },
+  {
+    "start": 1472.0,
+    "end": 1473.68,
+    "text": "it's super annoying as an engineer."
+  },
+  {
+    "start": 1473.68,
+    "end": 1474.76,
+    "text": "And you can't really be productive,"
+  },
+  {
+    "start": 1474.76,
+    "end": 1477.32,
+    "text": "because you're just constantly approving every command."
+  },
+  {
+    "start": 1477.32,
+    "end": 1479.6,
+    "text": "And just kind of navigating how to do this safely,"
+  },
+  {
+    "start": 1479.6,
+    "end": 1481.56,
+    "text": "in a way that scales across the different kinds"
+  },
+  {
+    "start": 1481.56,
+    "end": 1483.0,
+    "text": "of code basis people have,"
+  },
+  {
+    "start": 1483.0,
+    "end": 1486.36,
+    "text": "because not everyone runs their code in a Docker container"
+  },
+  {
+    "start": 1486.36,
+    "end": 1487.96,
+    "text": "was pretty tricky."
+  },
+  {
+    "start": 1487.96,
+    "end": 1489.24,
+    "text": "And essentially, the thing we landed on"
+  },
+  {
+    "start": 1489.24,
+    "end": 1491.0,
+    "text": "is there's some commands that are read only."
+  },
+  {
+    "start": 1491.0,
+    "end": 1492.76,
+    "text": "There's some static analysis that we do"
+  },
+  {
+    "start": 1492.76,
+    "end": 1495.0,
+    "text": "in order to figure out which commands can be combined"
+  },
+  {
+    "start": 1495.0,
+    "end": 1496.32,
+    "text": "in safe ways."
+  },
+  {
+    "start": 1496.32,
+    "end": 1498.92,
+    "text": "And then we have this pretty complex tiered permission"
+  },
+  {
+    "start": 1498.92,
+    "end": 1500.6,
+    "text": "system so that you can allow a list"
+  },
+  {
+    "start": 1500.6,
+    "end": 1502.8799999999999,
+    "text": "and block with commands at different levels."
+  },
+  {
+    "start": 1505.36,
+    "end": 1506.48,
+    "text": "Hi, Boris."
+  },
+  {
+    "start": 1506.48,
+    "end": 1509.28,
+    "text": "You mentioned giving an image to Cloud Code,"
+  },
+  {
+    "start": 1509.28,
+    "end": 1512.36,
+    "text": "which made me wonder if there's some sort of multimodal"
+  },
+  {
+    "start": 1512.36,
+    "end": 1513.76,
+    "text": "functionality that I'm not aware of,"
+  },
+  {
+    "start": 1513.76,
+    "end": 1515.72,
+    "text": "is that are you just pointing it at an image"
+  },
+  {
+    "start": 1515.72,
+    "end": 1517.48,
+    "text": "on the file system or something?"
+  },
+  {
+    "start": 1517.48,
+    "end": 1519.72,
+    "text": "Yeah, so Cloud Code is fully multimodal."
+  },
+  {
+    "start": 1519.72,
+    "end": 1520.92,
+    "text": "It has been from the start."
+  },
+  {
+    "start": 1520.92,
+    "end": 1524.48,
+    "text": "It's in a terminal, so it's a little hard to discover."
+  },
+  {
+    "start": 1524.48,
+    "end": 1526.4,
+    "text": "But yeah, you can take an image and just drag and drop it"
+  },
+  {
+    "start": 1526.4,
+    "end": 1527.92,
+    "text": "in that'll work."
+  },
+  {
+    "start": 1527.92,
+    "end": 1530.36,
+    "text": "You can give it a file path that'll work."
+  },
+  {
+    "start": 1530.36,
+    "end": 1533.12,
+    "text": "You can copy and paste the image in, and that works too."
+  },
+  {
+    "start": 1535.32,
+    "end": 1537.52,
+    "text": "So I'll use this pretty often for if I have a mock"
+  },
+  {
+    "start": 1537.52,
+    "end": 1539.72,
+    "text": "of something, I'll just drag and drop in the mock."
+  },
+  {
+    "start": 1539.72,
+    "end": 1540.96,
+    "text": "I'll tell it to implement it."
+  },
+  {
+    "start": 1540.96,
+    "end": 1543.64,
+    "text": "I'll give it up a tier server so it can iterate against it."
+  },
+  {
+    "start": 1543.64,
+    "end": 1545.32,
+    "text": "And yeah, it's just fully automated."
+  },
+  {
+    "start": 1549.96,
+    "end": 1553.28,
+    "text": "Why did you build a CLI tool instead of an IDE?"
+  },
+  {
+    "start": 1554.76,
+    "end": 1555.92,
+    "text": "Yeah, it's a good question."
+  },
+  {
+    "start": 1555.92,
+    "end": 1557.04,
+    "text": "I think there's probably two reasons."
+  },
+  {
+    "start": 1557.04,
+    "end": 1560.6,
+    "text": "One is we started this add-on-thropic."
+  },
+  {
+    "start": 1560.6,
+    "end": 1563.24,
+    "text": "And add-on-thropic people use a broad range of IDs."
+  },
+  {
+    "start": 1563.24,
+    "end": 1565.72,
+    "text": "And some people use VS Code, other people"
+  },
+  {
+    "start": 1565.72,
+    "end": 1569.84,
+    "text": "used Z or X Code or VIM or EMAX."
+  },
+  {
+    "start": 1569.84,
+    "end": 1572.4,
+    "text": "And it was just hard to build something that works for everyone."
+  },
+  {
+    "start": 1572.4,
+    "end": 1575.48,
+    "text": "And so terminal is just a common denominator."
+  },
+  {
+    "start": 1575.48,
+    "end": 1579.28,
+    "text": "The second thing is add-on-thropic."
+  },
+  {
+    "start": 1579.28,
+    "end": 1582.72,
+    "text": "We see up close how fast the model was getting better."
+  },
+  {
+    "start": 1582.72,
+    "end": 1584.72,
+    "text": "And so I think there's a good chance that by the end of the year,"
+  },
+  {
+    "start": 1584.72,
+    "end": 1587.6,
+    "text": "people aren't using IDs anymore."
+  },
+  {
+    "start": 1587.6,
+    "end": 1589.32,
+    "text": "And so we want to get ready for this future."
+  },
+  {
+    "start": 1589.32,
+    "end": 1592.24,
+    "text": "And we want to avoid over investing in UI and other layers"
+  },
+  {
+    "start": 1592.24,
+    "end": 1595.96,
+    "text": "on top given that the way the models are progressing,"
+  },
+  {
+    "start": 1595.96,
+    "end": 1598.68,
+    "text": "it may not be useful work pretty soon."
+  },
+  {
+    "start": 1602.8,
+    "end": 1603.96,
+    "text": "Yeah."
+  },
+  {
+    "start": 1603.96,
+    "end": 1607.28,
+    "text": "How much of you, I don't know if this is on."
+  },
+  {
+    "start": 1607.28,
+    "end": 1610.64,
+    "text": "How much of you used a broad code for machine learning modeling?"
+  },
+  {
+    "start": 1610.64,
+    "end": 1612.36,
+    "text": "Almost that auto-ML experience."
+  },
+  {
+    "start": 1612.36,
+    "end": 1616.04,
+    "text": "I was curious what the experience has been so far with that."
+  },
+  {
+    "start": 1616.04,
+    "end": 1618.72,
+    "text": "Yeah, I think the question was how much are we using"
+  },
+  {
+    "start": 1618.72,
+    "end": 1621.88,
+    "text": "a broad code for machine learning and modeling?"
+  },
+  {
+    "start": 1621.88,
+    "end": 1623.48,
+    "text": "We actually use it for this a bunch."
+  },
+  {
+    "start": 1623.48,
+    "end": 1626.44,
+    "text": "So both engineers and researchers add-on-thropic use"
+  },
+  {
+    "start": 1626.44,
+    "end": 1628.4,
+    "text": "quad code every day."
+  },
+  {
+    "start": 1628.4,
+    "end": 1632.1200000000001,
+    "text": "I think about 80% of people add-on-thropic that are technical use"
+  },
+  {
+    "start": 1632.1200000000001,
+    "end": 1633.48,
+    "text": "quad code every day."
+  },
+  {
+    "start": 1633.48,
+    "end": 1635.68,
+    "text": "And hopefully you can see that in the product and the amount"
+  },
+  {
+    "start": 1635.68,
+    "end": 1638.3600000000001,
+    "text": "of love and dog fooding we've put into it."
+  },
+  {
+    "start": 1638.3600000000001,
+    "end": 1641.68,
+    "text": "But this includes researchers who use tools like the notebook tool"
+  },
+  {
+    "start": 1641.68,
+    "end": 1643.8400000000001,
+    "text": "to edit and run notebooks."
+  },
+  {
+    "start": 1643.8400000000001,
+    "end": 1644.68,
+    "text": "OK, very cool."
+  },
+  {
+    "start": 1644.68,
+    "end": 1645.68,
+    "text": "Thank you."
+  },
+  {
+    "start": 1647.68,
+    "end": 1648.2,
+    "text": "All right."
+  },
+  {
+    "start": 1648.2,
+    "end": 1649.1200000000001,
+    "text": "I think that's it."
+  },
+  {
+    "start": 1649.1200000000001,
+    "end": 1650.1200000000001,
+    "text": "Thanks."
+  },
+  {
+    "start": 1650.12,
+    "end": 1651.12,
+    "text": "Thank you."
+  },
+  {
+    "start": 1651.12,
+    "end": 1652.12,
+    "text": "Thank you."
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "start": 0.0,
+    "end": 330.424,
+    "concept": "The moment"
+  },
+  {
+    "start": 330.424,
+    "end": 660.848,
+    "concept": "The speaker"
+  },
+  {
+    "start": 660.848,
+    "end": 991.2719999999999,
+    "concept": "The phrase"
+  },
+  {
+    "start": 991.2719999999999,
+    "end": 1321.696,
+    "concept": "The phrase"
+  },
+  {
+    "start": 1321.696,
+    "end": 1652.12,
+    "concept": "The speaker"
+  }
+]
